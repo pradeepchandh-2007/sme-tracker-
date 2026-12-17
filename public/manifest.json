@@ -1,0 +1,10 @@
+{
+  "name": "Square Mech Engineers Tracker",
+  "short_name": "SME Tracker",
+  "description": "Real-time Die Casting, Machining, Quality Inspection & Dispatch Tracker",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#007A33",
+  "orientation": "portrait"
+}
